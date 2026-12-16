@@ -1,0 +1,17 @@
+# AtlasPad bundle patch for DeepSeek Harness (local-first host-agent setup).
+# Override "atlas-mcp" and "atlas-skill" in your profile's cordis.patch.yml
+# if your local AtlasPad server runs on a custom port.
+- insert:
+    - id: atlas-mcp
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        transport: streamable-http
+        serverName: atlas
+        url: "http://127.0.0.1:4317/mcp"
+        toolCallTimeoutMs: 120000
+        startupTimeoutMs: 15000
+        failOnStartupError: false
+    - id: atlas-skill
+      name: "@atlas-pad/dsh-plugin"
+      config:
+        atlasUrl: "http://127.0.0.1:4317"
