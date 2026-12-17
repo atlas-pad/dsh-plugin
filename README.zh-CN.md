@@ -2,7 +2,7 @@
 
 [English](./README.md) | [官网](https://atlaspad.ai) | [社区与反馈](https://github.com/atlas-pad/community) | [Discord](https://discord.gg/yRRkJKAUc)
 
-把 **AtlasPad（与 Agent 协作的活草稿纸）** 直接装进 **DeepSeek Harness（`dsh`）** 右侧边栏。
+把 **AtlasPad（和 AI 共用的草稿纸）** 直接装进 **DeepSeek Harness（`dsh`）** 右侧边栏。
 
 ## 安装后有什么变化
 
