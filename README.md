@@ -2,7 +2,7 @@
 
 [中文说明](./README.zh-CN.md) | [Website](https://atlaspad.ai) | [Community](https://github.com/atlas-pad/community) | [Discord](https://discord.gg/yRRkJKAUc)
 
-Bring **AtlasPad** — a scratchpad next to your AI — directly into the **DeepSeek Harness (`dsh`)** right sidebar.
+Bring **AtlasPad** — a shared scratchpad for you and your AI — directly into the **DeepSeek Harness (`dsh`)** right sidebar.
 
 ## What Changes After Install
 
