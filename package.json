@@ -1,6 +1,6 @@
 {
   "name": "@atlas-pad/dsh-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AtlasPad for DeepSeek Harness: live local MCP App whiteboard in the right sidebar, Mermaid diagrams, tables, decision comments, and Flows.",
   "license": "MIT",
   "author": "AtlasPad <hello@atlaspad.ai>",

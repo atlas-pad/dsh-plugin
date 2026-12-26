@@ -2,12 +2,12 @@
 
 [English](./README.md) | [官网](https://atlaspad.ai) | [社区与反馈](https://github.com/atlas-pad/community) | [Discord](https://discord.gg/yRRkJKAUc)
 
-把 **AtlasPad（和 AI 共用的草稿纸）** 直接装进 **DeepSeek Harness（`dsh`）** 右侧边栏。
+把 **AtlasPad（和 AI 共用的可视化工作区）** 直接装进 **DeepSeek Harness（`dsh`）** 右侧边栏。
 
 ## 安装后有什么变化
 
 - **右侧栏实时 MCP App 白板**：在对话里发 `/atlas` 创建或打开白板时，右侧边栏自动展开无边框 **AtlasPad** 标签页并自动适配视区。
-- **原生可视化组件**：支持 Mermaid 流程图/架构图、表格/看板/时间线、幻灯片、交互式 HTML 原型以及黄色决策评论钉。
+- **原生可视化组件**：支持 Mermaid 流程图/架构图、表格/看板/时间线、幻灯片、交互式 HTML 原型以及黄色决策评论。
 - **人机双向回流**：在白板上发起评论讨论或决策操作，直接通过 `sessionController.prompt` 回传到当前 DeepSeek Harness 对话。
 - **零依赖、免编译**：纯 JS 双面插件（Host + Web Client），不依赖构建脚本，避开 `pnpm allowBuilds` 安装限制。
 
