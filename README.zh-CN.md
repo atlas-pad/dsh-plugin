@@ -2,7 +2,7 @@
 
 [English](./README.md) | [官网](https://atlaspad.ai) | [社区与反馈](https://github.com/atlas-pad/community) | [Discord](https://discord.gg/yRRkJKAUc)
 
-把 **AtlasPad（和 AI 共用的可视化工作区）** 直接装进 **DeepSeek Harness（`dsh`）** 右侧边栏。
+把 **AtlasPad（和 AI 共用的可视化工作区）** 直接装进 **DeepSeek Harness（`dsh`）** 右侧边栏，把冗长混乱的线性 AI 对话变成可随时鸟瞰全局的非线性 / 空间化 2D 思考画布。
 
 ## 安装后有什么变化
 

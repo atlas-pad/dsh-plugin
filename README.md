@@ -2,7 +2,7 @@
 
 [中文说明](./README.zh-CN.md) | [Website](https://atlaspad.ai) | [Community](https://github.com/atlas-pad/community) | [Discord](https://discord.gg/yRRkJKAUc)
 
-Bring **AtlasPad** — a shared visual workspace for working with your AI — directly into the **DeepSeek Harness (`dsh`)** right sidebar.
+Bring **AtlasPad** — a shared visual workspace for working with your AI — directly into the **DeepSeek Harness (`dsh`)** right sidebar — turning long, messy linear AI conversations into a persistent non-linear / spatial 2D canvas beside your chat.
 
 ## What Changes After Install
 
